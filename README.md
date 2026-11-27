@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/himanshigarg06/question-practice/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/himanshigarg06/question-practice/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/himanshigarg06/question-practice/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/himanshigarg06/question-practice/tree/master/0739-daily-temperatures) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/himanshigarg06/question-practice/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 ## Bracket Sequences
 |  |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0546-remove-boxes](https://github.com/himanshigarg06/question-practice/tree/master/0546-remove-boxes) |
 | [0560-subarray-sum-equals-k](https://github.com/himanshigarg06/question-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/himanshigarg06/question-practice/tree/master/0643-maximum-average-subarray-i) |
+| [0739-daily-temperatures](https://github.com/himanshigarg06/question-practice/tree/master/0739-daily-temperatures) |
 | [1004-max-consecutive-ones-iii](https://github.com/himanshigarg06/question-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/himanshigarg06/question-practice/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/himanshigarg06/question-practice/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/himanshigarg06/question-practice/tree/master/0739-daily-temperatures) |
 ## Tree
 |  |
 | ------- |
