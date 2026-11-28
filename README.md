@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/himanshigarg06/question-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1920-build-array-from-permutation](https://github.com/himanshigarg06/question-practice/tree/master/1920-build-array-from-permutation) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/himanshigarg06/question-practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/himanshigarg06/question-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/himanshigarg06/question-practice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/himanshigarg06/question-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0546-remove-boxes](https://github.com/himanshigarg06/question-practice/tree/master/0546-remove-boxes) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Binary Search
 |  |
 | ------- |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/himanshigarg06/question-practice/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/himanshigarg06/question-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/himanshigarg06/question-practice/tree/master/1004-max-consecutive-ones-iii) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Two Pointers
 |  |
 | ------- |
@@ -170,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/himanshigarg06/question-practice/tree/master/0217-contains-duplicate) |
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1859-sorting-the-sentence](https://github.com/himanshigarg06/question-practice/tree/master/1859-sorting-the-sentence) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/himanshigarg06/question-practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/himanshigarg06/question-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
