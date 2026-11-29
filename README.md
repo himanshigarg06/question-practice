@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/himanshigarg06/question-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/himanshigarg06/question-practice/tree/master/0032-longest-valid-parentheses) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
+| [0224-basic-calculator](https://github.com/himanshigarg06/question-practice/tree/master/0224-basic-calculator) |
 | [0387-first-unique-character-in-a-string](https://github.com/himanshigarg06/question-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/himanshigarg06/question-practice/tree/master/0459-repeated-substring-pattern) |
 | [0500-keyboard-row](https://github.com/himanshigarg06/question-practice/tree/master/0500-keyboard-row) |
@@ -66,11 +67,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/himanshigarg06/question-practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/himanshigarg06/question-practice/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/himanshigarg06/question-practice/tree/master/0029-divide-two-integers) |
+| [0224-basic-calculator](https://github.com/himanshigarg06/question-practice/tree/master/0224-basic-calculator) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/himanshigarg06/question-practice/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/himanshigarg06/question-practice/tree/master/0010-regular-expression-matching) |
+| [0224-basic-calculator](https://github.com/himanshigarg06/question-practice/tree/master/0224-basic-calculator) |
 ## Stack
 |  |
 | ------- |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/himanshigarg06/question-practice/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/himanshigarg06/question-practice/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/himanshigarg06/question-practice/tree/master/0084-largest-rectangle-in-histogram) |
+| [0224-basic-calculator](https://github.com/himanshigarg06/question-practice/tree/master/0224-basic-calculator) |
 | [0503-next-greater-element-ii](https://github.com/himanshigarg06/question-practice/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/himanshigarg06/question-practice/tree/master/0739-daily-temperatures) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/himanshigarg06/question-practice/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
