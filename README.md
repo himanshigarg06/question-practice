@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/himanshigarg06/question-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/himanshigarg06/question-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1920-build-array-from-permutation](https://github.com/himanshigarg06/question-practice/tree/master/1920-build-array-from-permutation) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/himanshigarg06/question-practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/himanshigarg06/question-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -341,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/himanshigarg06/question-practice/tree/master/0029-divide-two-integers) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
