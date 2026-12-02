@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/himanshigarg06/question-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/himanshigarg06/question-practice/tree/master/0739-daily-temperatures) |
 | [0992-subarrays-with-k-different-integers](https://github.com/himanshigarg06/question-practice/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/himanshigarg06/question-practice/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/himanshigarg06/question-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/himanshigarg06/question-practice/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/himanshigarg06/question-practice/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
+| [0994-rotting-oranges](https://github.com/himanshigarg06/question-practice/tree/master/0994-rotting-oranges) |
 ## Backtracking
 |  |
 | ------- |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/himanshigarg06/question-practice/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/himanshigarg06/question-practice/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/himanshigarg06/question-practice/tree/master/0226-invert-binary-tree) |
+| [0994-rotting-oranges](https://github.com/himanshigarg06/question-practice/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/himanshigarg06/question-practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
