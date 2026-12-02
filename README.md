@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/himanshigarg06/question-practice/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/himanshigarg06/question-practice/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/himanshigarg06/question-practice/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/himanshigarg06/question-practice/tree/master/0295-find-median-from-data-stream) |
 ## Manacher
 |  |
 | ------- |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/himanshigarg06/question-practice/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/himanshigarg06/question-practice/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/himanshigarg06/question-practice/tree/master/0217-contains-duplicate) |
+| [0295-find-median-from-data-stream](https://github.com/himanshigarg06/question-practice/tree/master/0295-find-median-from-data-stream) |
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/himanshigarg06/question-practice/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/himanshigarg06/question-practice/tree/master/0239-sliding-window-maximum) |
+| [0295-find-median-from-data-stream](https://github.com/himanshigarg06/question-practice/tree/master/0295-find-median-from-data-stream) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/himanshigarg06/question-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Monotonic Queue
 |  |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/himanshigarg06/question-practice/tree/master/0295-find-median-from-data-stream) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
 ## Binary Indexed Tree
 |  |
@@ -426,4 +430,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/himanshigarg06/question-practice/tree/master/0023-merge-k-sorted-lists) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/himanshigarg06/question-practice/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
