@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/himanshigarg06/question-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/himanshigarg06/question-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/himanshigarg06/question-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/himanshigarg06/question-practice/tree/master/0459-repeated-substring-pattern) |
 | [0500-keyboard-row](https://github.com/himanshigarg06/question-practice/tree/master/0500-keyboard-row) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/himanshigarg06/question-practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1859-sorting-the-sentence](https://github.com/himanshigarg06/question-practice/tree/master/1859-sorting-the-sentence) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/himanshigarg06/question-practice/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/himanshigarg06/question-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1920-build-array-from-permutation](https://github.com/himanshigarg06/question-practice/tree/master/1920-build-array-from-permutation) |
@@ -199,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/himanshigarg06/question-practice/tree/master/0217-contains-duplicate) |
 | [1051-height-checker](https://github.com/himanshigarg06/question-practice/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1859-sorting-the-sentence](https://github.com/himanshigarg06/question-practice/tree/master/1859-sorting-the-sentence) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/himanshigarg06/question-practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -295,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/himanshigarg06/question-practice/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/himanshigarg06/question-practice/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/himanshigarg06/question-practice/tree/master/0543-diameter-of-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/himanshigarg06/question-practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -305,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/himanshigarg06/question-practice/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/himanshigarg06/question-practice/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/himanshigarg06/question-practice/tree/master/0226-invert-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/himanshigarg06/question-practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -321,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/himanshigarg06/question-practice/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/himanshigarg06/question-practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/himanshigarg06/question-practice/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
