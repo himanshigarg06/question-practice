@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/himanshigarg06/question-practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1859-sorting-the-sentence](https://github.com/himanshigarg06/question-practice/tree/master/1859-sorting-the-sentence) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/himanshigarg06/question-practice/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
+| [3884-first-matching-character-from-both-ends](https://github.com/himanshigarg06/question-practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
 | ------- |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/himanshigarg06/question-practice/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/himanshigarg06/question-practice/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/himanshigarg06/question-practice/tree/master/0295-find-median-from-data-stream) |
+| [3884-first-matching-character-from-both-ends](https://github.com/himanshigarg06/question-practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Manacher
 |  |
 | ------- |
