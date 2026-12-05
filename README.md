@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/himanshigarg06/question-practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1859-sorting-the-sentence](https://github.com/himanshigarg06/question-practice/tree/master/1859-sorting-the-sentence) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/himanshigarg06/question-practice/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/himanshigarg06/question-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/himanshigarg06/question-practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/himanshigarg06/question-practice/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/himanshigarg06/question-practice/tree/master/0739-daily-temperatures) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/himanshigarg06/question-practice/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/himanshigarg06/question-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/himanshigarg06/question-practice/tree/master/1920-build-array-from-permutation) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/himanshigarg06/question-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
