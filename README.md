@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/himanshigarg06/question-practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/himanshigarg06/question-practice/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -151,12 +152,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/himanshigarg06/question-practice/tree/master/1920-build-array-from-permutation) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/himanshigarg06/question-practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2097-valid-arrangement-of-pairs](https://github.com/himanshigarg06/question-practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/himanshigarg06/question-practice/tree/master/2295-replace-elements-in-an-array) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/himanshigarg06/question-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/himanshigarg06/question-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/himanshigarg06/question-practice/tree/master/1920-build-array-from-permutation) |
+| [2295-replace-elements-in-an-array](https://github.com/himanshigarg06/question-practice/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/himanshigarg06/question-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
