@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/himanshigarg06/question-practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/himanshigarg06/question-practice/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/himanshigarg06/question-practice/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/himanshigarg06/question-practice/tree/master/0052-n-queens-ii) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
 ## String Matching
 |  |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/himanshigarg06/question-practice/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/himanshigarg06/question-practice/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/himanshigarg06/question-practice/tree/master/0052-n-queens-ii) |
 ## Dancing Links
 |  |
 | ------- |
