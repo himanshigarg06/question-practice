@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/himanshigarg06/question-practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/himanshigarg06/question-practice/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/himanshigarg06/question-practice/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/himanshigarg06/question-practice/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/himanshigarg06/question-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/himanshigarg06/question-practice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/himanshigarg06/question-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/himanshigarg06/question-practice/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/himanshigarg06/question-practice/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/himanshigarg06/question-practice/tree/master/0052-n-queens-ii) |
+| [0078-subsets](https://github.com/himanshigarg06/question-practice/tree/master/0078-subsets) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
 ## String Matching
 |  |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/himanshigarg06/question-practice/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/himanshigarg06/question-practice/tree/master/0078-subsets) |
 ## Design
 |  |
 | ------- |
