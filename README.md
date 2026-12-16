@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/himanshigarg06/question-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/himanshigarg06/question-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/himanshigarg06/question-practice/tree/master/0739-daily-temperatures) |
+| [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/himanshigarg06/question-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/himanshigarg06/question-practice/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/himanshigarg06/question-practice/tree/master/1004-max-consecutive-ones-iii) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/himanshigarg06/question-practice/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/himanshigarg06/question-practice/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
+| [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/himanshigarg06/question-practice/tree/master/0994-rotting-oranges) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/himanshigarg06/question-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Backtracking
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/himanshigarg06/question-practice/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/himanshigarg06/question-practice/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
+| [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
 ## String Matching
 |  |
 | ------- |
@@ -412,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/himanshigarg06/question-practice/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/himanshigarg06/question-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/himanshigarg06/question-practice/tree/master/0090-subsets-ii) |
+| [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
 ## Design
 |  |
 | ------- |
@@ -490,4 +494,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/himanshigarg06/question-practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
