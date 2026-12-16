@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/himanshigarg06/question-practice/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/himanshigarg06/question-practice/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/himanshigarg06/question-practice/tree/master/0076-minimum-window-substring) |
+| [0131-palindrome-partitioning](https://github.com/himanshigarg06/question-practice/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
 | [0224-basic-calculator](https://github.com/himanshigarg06/question-practice/tree/master/0224-basic-calculator) |
 | [0387-first-unique-character-in-a-string](https://github.com/himanshigarg06/question-practice/tree/master/0387-first-unique-character-in-a-string) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/himanshigarg06/question-practice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/himanshigarg06/question-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/himanshigarg06/question-practice/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/himanshigarg06/question-practice/tree/master/0131-palindrome-partitioning) |
 | [0546-remove-boxes](https://github.com/himanshigarg06/question-practice/tree/master/0546-remove-boxes) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/himanshigarg06/question-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/himanshigarg06/question-practice/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/himanshigarg06/question-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/himanshigarg06/question-practice/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/himanshigarg06/question-practice/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
 ## String Matching
 |  |
