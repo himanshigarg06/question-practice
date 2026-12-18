@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/himanshigarg06/question-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/himanshigarg06/question-practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/himanshigarg06/question-practice/tree/master/2295-replace-elements-in-an-array) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshigarg06/question-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/himanshigarg06/question-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/himanshigarg06/question-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/himanshigarg06/question-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0546-remove-boxes](https://github.com/himanshigarg06/question-practice/tree/master/0546-remove-boxes) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/himanshigarg06/question-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshigarg06/question-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/himanshigarg06/question-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/himanshigarg06/question-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Binary Search
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/himanshigarg06/question-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/himanshigarg06/question-practice/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/himanshigarg06/question-practice/tree/master/1004-max-consecutive-ones-iii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshigarg06/question-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -498,4 +501,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshigarg06/question-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
