@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/himanshigarg06/question-practice/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1357-apply-discount-every-n-orders](https://github.com/himanshigarg06/question-practice/tree/master/1357-apply-discount-every-n-orders) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/himanshigarg06/question-practice/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1920-build-array-from-permutation](https://github.com/himanshigarg06/question-practice/tree/master/1920-build-array-from-permutation) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/himanshigarg06/question-practice/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/himanshigarg06/question-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/himanshigarg06/question-practice/tree/master/0131-palindrome-partitioning) |
 | [0546-remove-boxes](https://github.com/himanshigarg06/question-practice/tree/master/0546-remove-boxes) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/himanshigarg06/question-practice/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/himanshigarg06/question-practice/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/himanshigarg06/question-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshigarg06/question-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/himanshigarg06/question-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/himanshigarg06/question-practice/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/himanshigarg06/question-practice/tree/master/0212-word-search-ii) |
 | [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/himanshigarg06/question-practice/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 ## String Matching
 |  |
 | ------- |
@@ -422,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/himanshigarg06/question-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/himanshigarg06/question-practice/tree/master/0090-subsets-ii) |
 | [0980-unique-paths-iii](https://github.com/himanshigarg06/question-practice/tree/master/0980-unique-paths-iii) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/himanshigarg06/question-practice/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 ## Design
 |  |
 | ------- |
@@ -508,4 +512,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/himanshigarg06/question-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Bitmask
+|  |
+| ------- |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/himanshigarg06/question-practice/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 <!---LeetCode Topics End-->
